@@ -27,3 +27,7 @@ My solutions to [HackerRank](https://www.hackerrank.com/) challenges, in Java an
 - [Weather Observation Station 4](MySQL/Weather%20Observation%20Station%204.sql)
 - [Weather Observation Station 8](MySQL/Weather%20Observation%20Station%208.sql)
 - [Weather Observation Station 9](MySQL/Weather%20Observation%20Station%209.sql)
+
+## License
+
+My solutions are under the [MIT](LICENSE) license. The problem statements belong to HackerRank.
